@@ -81,11 +81,11 @@
 ### 🕒 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#25](https://github.com/m3lonxd/zen-browser-lite/pull/25) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
-2. 💪 Opened PR [#25](https://github.com/m3lonxd/zen-browser-lite/pull/25) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
-3. 🎉 Merged PR [#19](https://github.com/m3lonxd/zen-browser-lite/pull/19) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
-4. 🗣 Commented on [#19](https://github.com/m3lonxd/zen-browser-lite/pull/19#issuecomment-7279909341) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
-5. 💪 Opened PR [#19](https://github.com/m3lonxd/zen-browser-lite/pull/19) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
+1. 🚀 Published release [1.0.0](https://github.com/Deadpool2000/qrforge/releases/tag/v1.0.0) in [Deadpool2000/qrforge](https://github.com/Deadpool2000/qrforge)
+2. 🎉 Merged PR [#25](https://github.com/m3lonxd/zen-browser-lite/pull/25) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
+3. 💪 Opened PR [#25](https://github.com/m3lonxd/zen-browser-lite/pull/25) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
+4. 🎉 Merged PR [#19](https://github.com/m3lonxd/zen-browser-lite/pull/19) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
+5. 🗣 Commented on [#19](https://github.com/m3lonxd/zen-browser-lite/pull/19#issuecomment-7279909341) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
 <!--END_SECTION:activity-->
 
 ---
