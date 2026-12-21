@@ -84,8 +84,8 @@
 1. 🚀 Published release [5.3.10](https://github.com/Deadpool2000/rtl8188eus/releases/tag/5.3.10) in [Deadpool2000/rtl8188eus](https://github.com/Deadpool2000/rtl8188eus)
 2. 💪 Opened PR [#327](https://github.com/aircrack-ng/rtl8188eus/pull/327) in [aircrack-ng/rtl8188eus](https://github.com/aircrack-ng/rtl8188eus)
 3. 🚀 Published release [1.0.0](https://github.com/Deadpool2000/qrforge/releases/tag/v1.0.0) in [Deadpool2000/qrforge](https://github.com/Deadpool2000/qrforge)
-4. 🎉 Merged PR [#25](https://github.com/m3lonxd/zen-browser-lite/pull/25) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
-5. 💪 Opened PR [#25](https://github.com/m3lonxd/zen-browser-lite/pull/25) in [m3lonxd/zen-browser-lite](https://github.com/m3lonxd/zen-browser-lite)
+4. 🎉 Merged PR [#25](https://github.com/omerdeb/zen-browser-lite/pull/25) in [omerdeb/zen-browser-lite](https://github.com/omerdeb/zen-browser-lite)
+5. 💪 Opened PR [#25](https://github.com/omerdeb/zen-browser-lite/pull/25) in [omerdeb/zen-browser-lite](https://github.com/omerdeb/zen-browser-lite)
 <!--END_SECTION:activity-->
 
 ---
