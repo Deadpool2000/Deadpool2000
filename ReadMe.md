@@ -81,11 +81,11 @@
 ### 🕒 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#5](https://github.com/Deadpool2000/tunnelx/issues/5) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
-2. ℹ️ Labeled issue [#5](https://github.com/Deadpool2000/tunnelx/issues/5) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
-3. ❗ Opened issue [#5](https://github.com/Deadpool2000/tunnelx/issues/5) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
+1. ℹ️ Labeled issue [#1](https://github.com/Deadpool2000/tunnelx/issues/1) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
+2. ℹ️ Labeled issue [#2](https://github.com/Deadpool2000/tunnelx/issues/2) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
+3. ℹ️ Labeled issue [#3](https://github.com/Deadpool2000/tunnelx/issues/3) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
 4. ℹ️ Labeled issue [#4](https://github.com/Deadpool2000/tunnelx/issues/4) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
-5. ❗ Opened issue [#4](https://github.com/Deadpool2000/tunnelx/issues/4) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
+5. ℹ️ Labeled issue [#5](https://github.com/Deadpool2000/tunnelx/issues/5) in [Deadpool2000/tunnelx](https://github.com/Deadpool2000/tunnelx)
 <!--END_SECTION:activity-->
 
 ---
